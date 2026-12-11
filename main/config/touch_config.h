@@ -1,0 +1,6 @@
+#define TOUCH_PIN_CS 1
+#define TOUCH_PIN_MISO 41
+#define TOUCH_PIN_MOSI 2
+#define TOUCH_PIN_CLK 42
+
+#define TARGETHOST SPI3_HOST
