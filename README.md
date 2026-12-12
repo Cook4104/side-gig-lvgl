@@ -17,12 +17,28 @@ ESP32 hotspot / LAN <-- HTTP GET /audio (cursor based) -- laptop (whisper.cpp)
 4. Press REC on the touchscreen to start a take.
 
 ## Laptop (laptop/)
+Manual Install
 ```
+cd externaldev
 pip install -r requirements.txt      # builds whisper.cpp; needs cmake + a C++ compiler
+```
+
+Usage
+```
 python transcriber.py                # join the ESP32-Recorder Wi-Fi first
 python transcriber.py --esp 192.168.1.50 --model small.en    # LAN mode
 ```
 The model downloads on first run. Speak, pause ~0.7 s, and the text shows up on the ESP32.
+
+Usage with dependencies check and run
+Windows
+```
+externaldev/start.bat                           # Checks and Install for dependencies if all is there run the python script.
+```
+UNIX/MacOS
+```
+externaldev/start.sh
+```
 
 ## HTTP API (ESP32)
 | Route | Purpose |
